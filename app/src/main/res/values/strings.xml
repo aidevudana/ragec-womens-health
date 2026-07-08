@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Ragec Women\'s Health</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_bookmarks">Saved</string>
+    <string name="nav_profile">Profile</string>
+</resources>
